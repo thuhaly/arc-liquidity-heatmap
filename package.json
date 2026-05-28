@@ -1,0 +1,13 @@
+{
+  "name": "arc-liquidity-heatmap",
+  "version": "1.0.0",
+  "description": "Track liquidity pockets and swap depth for major Arc pairs (USDC/EURC/USYC).",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "viem": "^2.22.16"
+  }
+}
